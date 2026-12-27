@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://a2zitsolution.netlify.app/sitemap.xml
+Sitemap: https://www.a2zitsolution.co.in/sitemap.xml
